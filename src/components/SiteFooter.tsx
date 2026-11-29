@@ -80,6 +80,17 @@ export default function SiteFooter() {
                 height={54}
               />
             </a>
+            <a
+              href="https://www.sideprojectors.com/project/115211/elvyy-free-online-tools-and-practical-articles"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://www.sideprojectors.com/img/badges/badge_show_black.png"
+                alt="Check out Elvyy – Free Online Tools & Practical Articles at @SideProjectors"
+                height={40}
+              />
+            </a>
           </div>
         </div>
       </div>
