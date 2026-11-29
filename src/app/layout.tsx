@@ -73,6 +73,12 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <CookieConsent />
+              {/* Simple Analytics */}
+        <script
+          async
+          data-hostname="elvyy.com"
+          src="https://scripts.simpleanalyticscdn.com/latest.js"
+        />
       </body>
     </html>
   );
