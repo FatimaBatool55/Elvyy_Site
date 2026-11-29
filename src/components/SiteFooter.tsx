@@ -45,6 +45,24 @@ export default function SiteFooter() {
           <p>© {new Date().getFullYear()} Elvyy. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <p>Every tool on this site is free, with no usage limits.</p>
+            {/* Simple Analytics Badge */}
+            <a
+              href="https://www.simpleanalytics.com?utm_source=elvyy.com&utm_content=badge"
+              referrerPolicy="origin"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://simpleanalyticsbadges.com/elvyy.com?background-light=edf3f4&text-light=677779&logo-light=ff4f64&background-dark=2a3638&text-dark=a4bdc0&logo-dark=ff4f64&radius=3&counter=false"
+                width={168}
+                height={40}
+                alt="Simple Analytics"
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                crossOrigin="anonymous"
+              />
+            </a>
+            {/* Fazier Badge */}
             <a
               href="https://fazier.com/launches/www.elvyy.com"
               target="_blank"
@@ -56,6 +74,7 @@ export default function SiteFooter() {
                 alt="Fazier badge"
               />
             </a>
+            {/* Twelve Tools Badge */}
             <a
               href="https://twelve.tools"
               target="_blank"
@@ -68,6 +87,7 @@ export default function SiteFooter() {
                 height={40}
               />
             </a>
+            {/* Startup Fame Badge */}
             <a
               href="https://startupfa.me/s/elvyy?utm_source=www.elvyy.com"
               target="_blank"
@@ -80,6 +100,7 @@ export default function SiteFooter() {
                 height={54}
               />
             </a>
+            {/* SideProjectors Badge */}
             <a
               href="https://www.sideprojectors.com/project/115211/elvyy-free-online-tools-and-practical-articles"
               target="_blank"
@@ -87,8 +108,23 @@ export default function SiteFooter() {
             >
               <img
                 src="https://www.sideprojectors.com/img/badges/badge_show_black.png"
-                alt="Check out Elvyy – Free Online Tools & Practical Articles at @SideProjectors"
+                alt="Check out Elvyy at SideProjectors"
                 height={40}
+              />
+            </a>
+            {/* SiteAuditHub Badge */}
+            <a
+              href="https://www.siteaudithub.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Free website audit tools"
+            >
+              <img
+                src="https://www.siteaudithub.com/wp-content/themes/siteaudithub-theme-v1.8-1-coAjVNiPX4WKzKyk/assets/badges/siteaudithub-badge-dark.svg"
+                alt="Audited by SiteAuditHub"
+                width={200}
+                height={56}
+                loading="lazy"
               />
             </a>
           </div>
