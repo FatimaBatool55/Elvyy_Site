@@ -43,7 +43,20 @@ export default function SiteFooter() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Elvyy. All rights reserved.</p>
-          <p>Every tool on this site is free, with no usage limits.</p>
+          <div className="flex items-center gap-4">
+            <p>Every tool on this site is free, with no usage limits.</p>
+            <a
+              href="https://fazier.com/launches/www.elvyy.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light"
+                width={120}
+                alt="Fazier badge"
+              />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
