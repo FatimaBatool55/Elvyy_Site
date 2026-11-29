@@ -41,7 +41,7 @@ export default function SiteFooter() {
             </ul>
           </div>
         </div>
-        <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Elvyy. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <p>Every tool on this site is free, with no usage limits.</p>
@@ -54,6 +54,18 @@ export default function SiteFooter() {
                 src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light"
                 width={120}
                 alt="Fazier badge"
+              />
+            </a>
+            <a
+              href="https://twelve.tools"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://twelve.tools/badge2-dark.svg"
+                alt="Featured on Twelve Tools"
+                width={148}
+                height={40}
               />
             </a>
           </div>
