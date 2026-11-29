@@ -43,7 +43,7 @@ export default function SiteFooter() {
         </div>
         <div className="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Elvyy. All rights reserved.</p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             <p>Every tool on this site is free, with no usage limits.</p>
             <a
               href="https://fazier.com/launches/www.elvyy.com"
@@ -66,6 +66,18 @@ export default function SiteFooter() {
                 alt="Featured on Twelve Tools"
                 width={148}
                 height={40}
+              />
+            </a>
+            <a
+              href="https://startupfa.me/s/elvyy?utm_source=www.elvyy.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://startupfa.me/badges/featured-badge.webp"
+                alt="Elvyy - Featured on Startup Fame"
+                width={171}
+                height={54}
               />
             </a>
           </div>
