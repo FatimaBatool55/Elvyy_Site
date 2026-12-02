@@ -9,6 +9,8 @@ const LIMITS: Record<Mode, { chars: number; label: string }> = {
   caption: { chars: 2200, label: "Instagram caption" },
 };
 
+const HASHTAG_LIMIT = 5;
+
 function countHashtags(text: string) {
   const matches = text.match(/#[\w]+/g);
   return matches ? matches.length : 0;
@@ -33,7 +35,7 @@ const FEED_PREVIEW_CHARS = 125;
 export default function InstagramCounter() {
   const [mode, setMode] = useState<Mode>("caption");
   const [text, setText] = useState(
-    "Starting the week with a plan ✨ New free tools are live, no account needed. Link in bio to try the GPA calculator and more. #studytips #freetools #productivity"
+    "Starting the week with a plan ✨ New free tools are live, no account needed. Link in bio to try the GPA calculator and more. #studytips #freetools"
   );
 
   const limit = LIMITS[mode];
@@ -55,8 +57,7 @@ export default function InstagramCounter() {
     return cut;
   }, [text, mode, chars]);
 
-  const tooManyHashtags = hashtags > 30;
-  const hashtagWarning = hashtags > 5 && mode === "caption";
+  const tooManyHashtags = hashtags > HASHTAG_LIMIT;
 
   return (
     <div>
@@ -103,7 +104,7 @@ export default function InstagramCounter() {
         <div className="rounded-lg border border-line bg-card p-4">
           <p className="font-mono text-[11px] uppercase tracking-wide text-ink-soft">Hashtags</p>
           <p className={`mt-1 font-display text-3xl ${tooManyHashtags ? "text-red-700" : "text-ink"}`}>
-            {hashtags} / 30
+            {hashtags} / {HASHTAG_LIMIT}
           </p>
         </div>
         <div className="rounded-lg border border-line bg-card p-4">
@@ -121,13 +122,7 @@ export default function InstagramCounter() {
 
       {tooManyHashtags && (
         <p className="mt-3 text-sm text-ink">
-          Instagram allows a maximum of 30 hashtags per caption. Captions with more than this will fail to post.
-        </p>
-      )}
-
-      {hashtagWarning && !tooManyHashtags && (
-        <p className="mt-3 text-sm text-ink-soft">
-          You are using {hashtags} hashtags. Many creators find 3 to 8 relevant hashtags perform as well as a long list, with less visual clutter.
+          Instagram now limits posts and Reels to a maximum of 5 hashtags, down from the previous limit of 30. You are using {hashtags}, so {hashtags - HASHTAG_LIMIT} will need to be removed.
         </p>
       )}
 
