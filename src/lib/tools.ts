@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "word-to-page-calculator",
+    name: "Word Count to Page Count Calculator",
+    short: "Convert words to pages or pages to words",
+    description:
+      "Free word count to page count calculator. Convert words to pages or pages to words for any font, size and spacing. Unlimited free, no account needed.",
+    category: "Utility",
+  },
+  {
     slug: "class-rank-calculator",
     name: "Class Rank and Percentile Calculator",
     short: "Convert rank to percentile or find the rank you need",
