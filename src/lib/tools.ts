@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "freelance-rate-calculator",
+    name: "Freelance Writer Rate Calculator",
+    short: "Turn hourly rate, per-word rate and platform fees into real numbers",
+    description:
+      "Free freelance rate calculator. Turn your hourly rate into a project quote, convert per-word rates to hourly equivalents, and see your take-home after platform fees.",
+    category: "Utility",
+  },
+  {
     slug: "word-to-page-calculator",
     name: "Word Count to Page Count Calculator",
     short: "Convert words to pages or pages to words",
