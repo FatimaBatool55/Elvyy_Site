@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "pinterest-counter",
+    name: "Pinterest Pin Title and Description Checker",
+    short: "Check Pinterest title and description limits",
+    description:
+      "Free Pinterest pin title and description checker. Check character limits, hashtag count, and preview how your pin looks before it gets cut off in the grid.",
+    category: "Utility",
+  },
+  {
     slug: "instagram-counter",
     name: "Instagram Bio and Caption Counter",
     short: "Check Instagram character limits and hashtag count",
