@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "instagram-counter",
+    name: "Instagram Bio and Caption Counter",
+    short: "Check Instagram character limits and hashtag count",
+    description:
+      "Free Instagram bio and caption counter. Check character limits, hashtag count, and see exactly what gets cut off before the more button. Unlimited free, no account needed.",
+    category: "Utility",
+  },
+  {
     slug: "freelance-rate-calculator",
     name: "Freelance Writer Rate Calculator",
     short: "Turn hourly rate, per-word rate and platform fees into real numbers",
