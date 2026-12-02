@@ -6,7 +6,7 @@ import { getTool } from "@/lib/tools";
 
 const title = "Instagram Bio and Caption Character Counter, Free, No Login";
 const description =
-  "Free Instagram bio and caption counter. Check character limits, hashtag count, and see exactly what gets cut off before the more button. Unlimited free, no account needed.";
+  "Free Instagram bio and caption counter. Check character limits, the new 5 hashtag limit, and see exactly what gets cut off before the more button.";
 
 export const metadata: Metadata = {
   title,
@@ -29,8 +29,8 @@ const faqs = [
     a: "Instagram captions have a maximum of 2200 characters, including hashtags and mentions within the caption text.",
   },
   {
-    q: "How many hashtags can I use on Instagram?",
-    a: "Instagram allows a maximum of 30 hashtags per post. Posts with more than 30 will fail to publish. Many creators use far fewer, often between 3 and 8, for a cleaner look.",
+    q: "How many hashtags can I use on Instagram now?",
+    a: "Instagram now limits posts and Reels to a maximum of 5 hashtags. This replaced the previous limit of 30 hashtags.",
   },
   {
     q: "How much of my caption shows before 'more' in the feed?",
@@ -71,8 +71,8 @@ export default function Page() {
         </section>
 
         <section>
-          <h2 className="font-display text-xl text-ink">The 30 hashtag limit</h2>
-          <p className="mt-2">Instagram technically allows up to 30 hashtags per post, and exceeding that limit will prevent the post from publishing at all. In practice, using all 30 often looks cluttered and can read as spammy to viewers. Many creators find that 3 to 8 well chosen, relevant hashtags perform just as well for reach, with a cleaner looking caption.</p>
+          <h2 className="font-display text-xl text-ink">The new 5 hashtag limit</h2>
+          <p className="mt-2">Instagram has reduced the hashtag limit on posts and Reels to a maximum of 5, down from the previous limit of 30. Posts that exceed this count will not publish until the extra hashtags are removed. This makes choosing the right hashtags more important than ever, since there is no longer room to cast a wide net with a long list.</p>
         </section>
 
         <section>
