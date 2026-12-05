@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "youtube-counter",
+    name: "YouTube Title and Description Checker",
+    short: "Check YouTube title and description limits with preview",
+    description:
+      "Free YouTube title and description checker. Check character limits, hashtag count, and preview exactly where your title and description get cut off.",
+    category: "Utility",
+  },
+  {
     slug: "pinterest-counter",
     name: "Pinterest Pin Title and Description Checker",
     short: "Check Pinterest title and description limits",
