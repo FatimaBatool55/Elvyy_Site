@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "hashtag-counter",
+    name: "Hashtag Counter and Platform Limits",
+    short: "Check your hashtags against every platform's limit",
+    description:
+      "Free hashtag counter that checks your post against Instagram, TikTok, X, YouTube, LinkedIn, Pinterest, Facebook and Threads limits in one place.",
+    category: "Utility",
+  },
+  {
     slug: "youtube-counter",
     name: "YouTube Title and Description Checker",
     short: "Check YouTube title and description limits with preview",
