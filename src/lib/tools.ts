@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "fiverr-fee-calculator",
+    name: "Fiverr Fee Calculator",
+    short: "See your net earnings in PKR after Fiverr fees",
+    description:
+      "Free Fiverr fee calculator. See exactly how much you take home in PKR after Fiverr's 20% seller fee and withdrawal fees. Find out what to charge for a target amount.",
+    category: "Utility",
+  },
+  {
     slug: "engagement-rate-calculator",
     name: "Engagement Rate Calculator",
     short: "Calculate engagement by followers, reach or impressions",
