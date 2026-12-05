@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "meeting-cost-calculator",
+    name: "Meeting Cost Calculator",
+    short: "See the real cost of a meeting based on salaries",
+    description:
+      "Free meeting cost calculator. Enter attendee salaries to see the real cost per minute and hour, plus a live timer that counts the cost as your meeting runs.",
+    category: "Utility",
+  },
+  {
     slug: "fiverr-fee-calculator",
     name: "Fiverr Fee Calculator",
     short: "See your net earnings in PKR after Fiverr fees",
