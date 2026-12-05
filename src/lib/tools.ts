@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "engagement-rate-calculator",
+    name: "Engagement Rate Calculator",
+    short: "Calculate engagement by followers, reach or impressions",
+    description:
+      "Free engagement rate calculator. Calculate engagement by followers, reach or impressions from likes, comments, shares and saves. See how your rate compares.",
+    category: "Utility",
+  },
+  {
     slug: "hashtag-counter",
     name: "Hashtag Counter and Platform Limits",
     short: "Check your hashtags against every platform's limit",
