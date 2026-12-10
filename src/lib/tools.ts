@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "timezone-overlap-finder",
+    name: "Timezone Overlap Finder",
+    short: "Find overlapping working hours between two timezones",
+    description:
+      "Free timezone overlap finder. Enter working hours for two timezones to find the exact window when both teams are online, adjusted for daylight saving automatically.",
+    category: "Utility",
+  },
+  {
     slug: "meeting-cost-calculator",
     name: "Meeting Cost Calculator",
     short: "See the real cost of a meeting based on salaries",
