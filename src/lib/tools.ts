@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "invoice-late-fee-calculator",
+    name: "Invoice Due Date and Late Fee Calculator",
+    short: "Find the due date and calculate late fees owed",
+    description:
+      "Free invoice due date and late fee calculator. Enter payment terms to find the due date, check if an invoice is overdue, and calculate the exact late fee owed.",
+    category: "Utility",
+  },
+  {
     slug: "timezone-overlap-finder",
     name: "Timezone Overlap Finder",
     short: "Find overlapping working hours between two timezones",
