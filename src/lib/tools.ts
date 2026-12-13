@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "lesson-time-planner",
+    name: "Lesson Time Planner",
+    short: "Plan a class period in minutes per segment",
+    description:
+      "Free lesson time planner. Break a class period into segments with minutes for each, check it fits your period length, and scale to fit automatically.",
+    category: "Utility",
+  },
+  {
     slug: "percent-to-grade-converter",
     name: "Percent to Letter Grade Converter",
     short: "Convert a percent score to a letter grade on any scale",
