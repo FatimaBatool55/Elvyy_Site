@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "project-quote-estimator",
+    name: "Project Quote Estimator",
+    short: "Turn tasks, hours and a rate into a client-ready quote",
+    description:
+      "Free project quote estimator. Break a project into tasks with hours and rates, add a buffer for revisions, and get a client-ready quote with deposit split.",
+    category: "Utility",
+  },
+  {
     slug: "daraz-profit-calculator",
     name: "Daraz Seller Commission and Profit Calculator",
     short: "Calculate your real profit per unit after Daraz fees",
