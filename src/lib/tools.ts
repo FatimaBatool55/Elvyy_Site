@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "daraz-profit-calculator",
+    name: "Daraz Seller Commission and Profit Calculator",
+    short: "Calculate your real profit per unit after Daraz fees",
+    description:
+      "Free Daraz seller profit calculator. Enter your selling price, cost, commission and fees to see your real payout and profit per unit in PKR.",
+    category: "Utility",
+  },
+  {
     slug: "invoice-late-fee-calculator",
     name: "Invoice Due Date and Late Fee Calculator",
     short: "Find the due date and calculate late fees owed",
