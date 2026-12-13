@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "image-kb-compressor",
+    name: "Compress Image to Exact KB",
+    short: "Compress a photo to 20, 50, 100 KB or any target size",
+    description:
+      "Free image compressor that targets an exact file size like 20 KB, 50 KB or 100 KB for forms and uploads. Works entirely in your browser, nothing is uploaded.",
+    category: "Utility",
+  },
+  {
     slug: "lesson-time-planner",
     name: "Lesson Time Planner",
     short: "Plan a class period in minutes per segment",
