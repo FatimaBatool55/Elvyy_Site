@@ -174,3 +174,30 @@ export default function PercentToGradeConverter() {
                       <button
                         onClick={() => setBands((prev) => prev.filter((x) => x.id !== b.id))}
                         aria-label="Remove grade"
+                        className="text-ink-soft transition-colors hover:text-ink"
+                      >
+                        ✕
+                      </button>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {bands.length < 20 && (
+          <button
+            onClick={() => setBands((prev) => [...prev, { id: nextId++, grade: "New grade", min: "0" }])}
+            className="mt-3 font-mono text-xs uppercase tracking-wide text-sage-deep hover:underline"
+          >
+            + Add grade band
+          </button>
+        )}
+        <p className="mt-2 text-xs text-ink-soft">
+          Edit any label or threshold to match your school, country or custom scale. Bands are automatically sorted by threshold, so the order you type them in does not matter.
+        </p>
+      </div>
+    </div>
+  );
+}
