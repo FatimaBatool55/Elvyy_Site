@@ -16,6 +16,14 @@ export const tools: Tool[] = [
     category: "Utility",
   },
   {
+    slug: "percent-to-grade-converter",
+    name: "Percent to Letter Grade Converter",
+    short: "Convert a percent score to a letter grade on any scale",
+    description:
+      "Free percent to letter grade converter with a fully customizable scale. Edit every threshold to match your school's grading system, or use a built-in preset.",
+    category: "Student",
+  },
+  {
     slug: "project-quote-estimator",
     name: "Project Quote Estimator",
     short: "Turn tasks, hours and a rate into a client-ready quote",
