@@ -18,7 +18,7 @@ export default function ToolShell({
             "@type": "WebApplication",
             name: tool.name,
             description: tool.description,
-            url: `https://elvyy.com/tools/${tool.slug}`,
+            url: `https://www.elvyy.com/tools/${tool.slug}`,
             applicationCategory: "UtilityApplication",
             offers: {
               "@type": "Offer",
