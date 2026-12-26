@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://elvyy.com/sitemap.xml",
+    sitemap: "https://www.elvyy.com/sitemap.xml",
   };
 }
