@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "GPA Calculator, Free Online, No Login Required",
     description:
       "Calculate your GPA instantly. Enter courses, credits and grades. Plan future GPA too. Free, unlimited, no account needed.",
-    url: "https://elvyy.com/tools/gpa-calculator",
+    url: "https://www.elvyy.com/tools/gpa-calculator",
   },
 };
 

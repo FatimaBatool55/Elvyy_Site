@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Cookie Policy, How Elvyy Uses Cookies",
     description:
       "How Elvyy uses cookies and local storage, what each one does, and how you can control or remove them in your browser.",
-    url: "https://elvyy.com/cookie-policy",
+    url: "https://www.elvyy.com/cookie-policy",
   },
 };
 

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/percent-to-grade-converter",
+    url: "https://www.elvyy.com/tools/percent-to-grade-converter",
   },
 };
 

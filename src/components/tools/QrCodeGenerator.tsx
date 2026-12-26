@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 export default function QrCodeGenerator() {
-  const [value, setValue] = useState("https://elvyy.com");
+  const [value, setValue] = useState("https://www.elvyy.com");
 
   const src = value.trim()
     ? `https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=${encodeURIComponent(

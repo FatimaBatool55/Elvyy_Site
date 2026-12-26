@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/honours-cgpa-calculator",
+    url: "https://www.elvyy.com/tools/honours-cgpa-calculator",
   },
 };
 

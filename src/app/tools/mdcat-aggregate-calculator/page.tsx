@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/tools/mdcat-aggregate-calculator" },
-  openGraph: { title, description, url: "https://elvyy.com/tools/mdcat-aggregate-calculator" },
+  openGraph: { title, description, url: "https://www.elvyy.com/tools/mdcat-aggregate-calculator" },
 };
 
 const faqs = [

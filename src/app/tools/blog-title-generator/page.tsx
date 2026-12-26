@@ -12,7 +12,7 @@ description:
     title: "AI Blog Title Generator, 100% Free, No Login",
     description:
       "Enter a topic and get 10 SEO-friendly title ideas. Unlimited free, no account needed.",
-    url: "https://elvyy.com/tools/blog-title-generator",
+    url: "https://www.elvyy.com/tools/blog-title-generator",
   },
 };
 

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "All Tools",
     description: "Every free tool on Elvyy, in one place. No limits, no signups.",
-    url: "https://elvyy.com/tools",
+    url: "https://www.elvyy.com/tools",
   },
 };
 

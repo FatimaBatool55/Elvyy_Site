@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/fast-aggregate-calculator",
+    url: "https://www.elvyy.com/tools/fast-aggregate-calculator",
   },
 };
 
@@ -27,7 +27,7 @@ export default function Page() {
             "@type": "WebApplication",
             name: "FAST Aggregate Calculator",
             description,
-            url: "https://elvyy.com/tools/fast-aggregate-calculator",
+            url: "https://www.elvyy.com/tools/fast-aggregate-calculator",
             applicationCategory: "UtilityApplication",
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           }),

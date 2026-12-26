@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/nust-aggregate-calculator",
+    url: "https://www.elvyy.com/tools/nust-aggregate-calculator",
   },
 };
 
@@ -27,7 +27,7 @@ export default function Page() {
             "@type": "WebApplication",
             name: "NUST Aggregate Calculator",
             description,
-            url: "https://elvyy.com/tools/nust-aggregate-calculator",
+            url: "https://www.elvyy.com/tools/nust-aggregate-calculator",
             applicationCategory: "UtilityApplication",
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           }),

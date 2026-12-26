@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact",
     description: "Get in touch with the Elvyy team.",
-    url: "https://elvyy.com/contact",
+    url: "https://www.elvyy.com/contact",
   },
 };
 

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/timezone-overlap-finder",
+    url: "https://www.elvyy.com/tools/timezone-overlap-finder",
   },
 };
 

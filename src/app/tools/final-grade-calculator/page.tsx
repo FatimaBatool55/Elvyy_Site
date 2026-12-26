@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Final Grade Calculator, 100% Free, No Login",
     description:
       "Find the exact score you need on remaining work to hit your target grade. Unlimited free, no account needed.",
-    url: "https://elvyy.com/tools/final-grade-calculator",
+    url: "https://www.elvyy.com/tools/final-grade-calculator",
   },
 };
 

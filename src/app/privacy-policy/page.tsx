@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Privacy Policy",
     description: "Privacy Policy for Elvyy.",
-    url: "https://elvyy.com/privacy-policy",
+    url: "https://www.elvyy.com/privacy-policy",
   },
 };
 

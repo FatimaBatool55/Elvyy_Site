@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://elvyy.com/tools/book-finish-date-calculator",
+    url: "https://www.elvyy.com/tools/book-finish-date-calculator",
   },
 };
 
