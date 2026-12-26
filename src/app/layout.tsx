@@ -56,8 +56,8 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Elvyy",
-              url: "https://elvyy.com",
-              logo: "https://elvyy.com/logo.png",
+              url: "https://www.elvyy.com",
+              logo: "https://www.elvyy.com/logo.png",
               description:
                 "Free online tools and practical articles on money, health, productivity, and lifestyle.",
               founder: {
@@ -73,7 +73,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <CookieConsent />
-              {/* Simple Analytics */}
+        {/* Simple Analytics */}
         <script
           async
           data-hostname="elvyy.com"
